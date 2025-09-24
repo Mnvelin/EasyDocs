@@ -1,0 +1,145 @@
+<html>
+    <link rel="stylesheet" href="Style.css">
+    <script src="Script.js"></script>
+    <script src='https://cdn.rawgit.com/naptha/tesseract.js/1.0.10/dist/tesseract.js'></script>
+
+    <title>EasyDocs</title>
+    
+<body id="body">
+
+    <P id="title">EasyDocs</P>
+
+    <label id="FNtext">First name :</label>
+    <input type="text" id="inputFN" value="">
+
+    <label id="SNtext">Surname :</label>
+    <input type="text" id="inputSN">
+
+    <label id="PNtext">Passport number :</label>
+    <input type="text" id="inputPN">
+
+    <label id="NTtext">Nationality :</label>
+    <select id="selectNT">
+        <option value="LBY">LBY</option>
+        <option value="EGY">EGY</option>
+        <option value="TUN">TUN</option>
+    </select>
+
+    <label id="TItext">Title :</label>
+    <select id="selectTI">
+        <option value="M">Male</option>
+        <option value="F">Female</option>
+    </select>
+
+    <label id="PStext">Passenger number :</label>
+    <select id="selectPS">
+        <option value="1">P1</option>
+        <option value="2">P2</option>
+        <option value="3">P3</option>
+        <option value="4">P4</option>
+        <option value="5">P5</option>
+        <option value="6">P6</option>
+        <option value="7">P7</option>
+        <option value="8">P8</option>
+        <option value="9">P9</option>
+        <option value="10">P10</option>
+        <option value="11">P11</option>
+        <option value="12">P12</option>
+        <option value="13">P13</option>
+        <option value="14">P14</option>
+        <option value="15">P15</option>
+        <option value="16">P16</option>
+        <option value="17">P17</option>
+        <option value="18">P18</option>
+        <option value="19">P19</option>
+        <option value="20">P20</option>
+        <option value="21">P21</option>
+        <option value="22">P22</option>
+        <option value="23">P23</option>
+        <option value="24">P24</option>
+        <option value="25">P25</option>
+        <option value="26">P26</option>
+        <option value="27">P27</option>
+        <option value="28">P28</option>
+        <option value="29">P29</option>
+        <option value="30">P30</option>
+        <option value="31">P31</option>
+        <option value="32">P32</option>
+        <option value="33">P33</option>
+        <option value="34">p34</option>
+        <option value="35">P35</option>
+        <option value="36">P36</option>
+        <option value="37">P37</option>
+        <option value="38">P38</option>
+        <option value="39">P39</option>
+        <option value="40">P40</option>
+        <option value="41">P41</option>
+        <option value="42">P42</option>
+        <option value="43">P43</option>
+        <option value="44">P44</option>
+        <option value="45">P45</option>
+        <option value="46">P46</option>
+        <option value="47">P47</option>
+        <option value="48">P48</option>
+        <option value="49">P49</option>
+        <option value="50">P50</option>
+    </select>
+
+    <label id="BDtext">Birthday :</label>
+    <input type="date" id="dateBD">
+
+    <label id="EDtext">Expiry Date :</label>
+    <input type="date" id="dateED">
+
+    <label id="ALtext">Airline :</label>
+    <select id="selectAL">
+        <option value="LN">LN</option>
+        <option value="8U">8U</option>
+        <option value="MB">MB</option>
+        <option value="MS">MS</option>
+    </select>
+
+    <label id="PItext">Place of issue :</label>
+    <select id="selectPI">
+        <option value="LBY">LBY</option>
+        <option value="EGY">EGY</option>
+        <option value="TUN">TUN</option>
+    </select>
+
+    <label id="FStext">Flight segments :</label>
+    <select id="selectFS">
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+    </select>
+
+    <label id="Dash">-</label>
+    <select id="selectSS">
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+    </select>
+
+    <label id="ADocstext">Amadeus Docs :</label>
+    <label id="VDocstext">Videcom Docs :</label>
+    <label id="AmaduesDocs"></label>
+    <label id="VidecomDocs"></label>
+    <button id="GetAdocsButton" onclick="Getdocs()">Done</button>
+    <button id="CopyAButton" onclick="copyAText()">Copy </button>
+    <button id="GetVdocsButton" onclick="Getdocs()">Done</button>
+    <button id="CopyVButton" onclick="copyVText()">Copy </button>
+
+        <input type="file" id="input_image" name="input_image" />
+        <button id="Next" onclick="Next()">Next</button>
+		<progress id="progressbar" min="0" max="1" value="0"></progress>
+</body>
+</html>

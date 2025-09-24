@@ -1,0 +1,279 @@
+#body {
+    background-color: rgb(240, 240, 240);
+}
+#title {
+    position: absolute;
+    color: grey;
+    font-size: 60px;
+    left: 2%;
+    top: 1%;
+}
+#Next {
+    position: absolute;
+    left: 59%;
+    top: 11%;
+    width: 5%;
+    height:5.5%;
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+
+}
+#input_image {
+    position: absolute;
+    left: 38%;
+    top: 11%;
+    width: 20%;
+    height: 5.5%;
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+}
+#progressbar {
+    position: absolute;
+    visibility: hidden;
+    left: 38%;
+    top: 17%;
+    width: 20%;
+    height: 3%;
+}
+#progressbar::-webkit-progress-bar {
+    background-color: #f0f0f0; /* Change the background color of the progress bar */
+  }
+#progressbar::-webkit-progress-value {
+    background-color: #4caf50; /* Change the color of the progress bar */
+}
+#progressbar {
+    color: #fff; /* Change the color of the text inside the progress bar */
+}
+
+#uploadForm {
+    position: absolute;
+    left: 50%;
+    top: 15%;
+}
+#FNtext {
+    position: absolute;
+    left: 5%;
+    top: 30%;
+}
+
+#inputFN {
+    position: absolute;
+    left: 15%;
+    top: 30%;
+}
+
+#SNtext {
+    position: absolute;
+    left: 35%;
+    top: 30%;
+}
+
+#inputSN {
+    position: absolute;
+    left: 45%;
+    top: 30%;
+}
+
+#PNtext {
+    position: absolute;
+    left: 65%;
+    top: 30%;
+}
+
+#inputPN {
+    position: absolute;
+    left: 80%;
+    top: 30%;
+}
+
+#NTtext {
+    position: absolute;
+    left: 5%;
+    top: 35%;
+}
+
+#selectNT {
+    position: absolute;
+    left: 15%;
+    top: 35%;
+}
+
+#TItext {
+    position: absolute;
+    left: 35%;
+    top: 35%;
+}
+
+#selectTI {
+    position: absolute;
+    left: 45%;
+    top: 35%;
+}
+
+#PStext {
+    position: absolute;
+    left: 65%;
+    top: 35%;
+}
+
+#selectPS {
+    position: absolute;
+    left: 80%;
+    top: 35%;
+}
+
+#BDtext {
+    position: absolute;
+    left: 5%;
+    top: 40%;
+}
+
+#dateBD {
+    position: absolute;
+    left: 15%;
+    top: 40%;
+}
+
+#EDtext {
+    position: absolute;
+    left: 35%;
+    top: 40%;
+}
+#dateED {
+    position: absolute;
+    left: 45%;
+    top: 40%;
+}
+#ALtext {
+    position: absolute;
+    left: 65%;
+    top: 40%;
+}
+#selectAL {
+    position: absolute;
+    left: 80%;
+    top: 40%;
+}
+
+#PItext {
+    position: absolute;
+    left: 5%;
+    top: 45%;
+}
+
+#selectPI {
+    position: absolute;
+    left: 15%;
+    top: 45%;
+}
+
+#FStext {
+    position: absolute;
+    left: 35%;
+    top: 45%;
+}
+
+#selectFS {
+    position: absolute;
+    width: fit-content;
+    left: 48%;
+    top: 45%;
+}
+#Dash {
+    position: absolute;
+    width: fit-content;
+    left: 52.5%;
+    top: 45%;
+}
+#selectSS {
+    position: absolute;
+    width: fit-content;
+    left: 55%;
+    top: 45%;
+}
+
+#AmaduesDocs {
+    background-color: rgb(223, 223, 223);
+    position: absolute;
+    width: 60%;
+    height: fit-content + 3px;
+    left: 15%;
+    top: 60%;
+}
+#VidecomDocs {
+    background-color: rgb(223, 223, 223);
+    position: absolute;
+    width: 60%;
+    height: fit-content + 3px;
+    left: 15%;
+    top: 65%;
+}
+
+#GetAdocsButton {
+    position: absolute;
+    left: 80%;
+    top: 60%;
+}
+
+#CopyAButton {
+    position: absolute;
+    left: 85%;
+    top: 60%;
+}
+#GetVdocsButton {
+    position: absolute;
+    left: 80%;
+    top: 65%;
+}
+
+#CopyVButton {
+    position: absolute;
+    left: 85%;
+    top: 65%;
+}
+
+#ADocstext {
+    position: absolute;
+    left: 5%;
+    top: 60%;
+}
+#VDocstext {
+    position: absolute;
+    left: 5%;
+    top: 65%;
+}
+#credits {
+    position: absolute;
+    left: 17%;
+    top: 75%;
+}
+#logo {
+    position: absolute;
+    width: auto;
+    height: 25%;
+    left: 3.5%;
+    top: 70%;
+}
+#Copyright {
+    position: absolute;
+    font-size: 8px;
+    left: 25%;
+    top: 97.5%;
+    text-align: center;
+}
+#MRZcode {
+    position: absolute;
+    font-size: 10px;
+    left: 50%;
+    top: 80%;
+}

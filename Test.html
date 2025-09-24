@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced MRZ OCR</title>
+</head>
+<body>
+    <h1>Enhanced MRZ OCR Example</h1>
+    
+    <!-- Input to upload an image -->
+    <input type="file" id="imageUpload" accept="image/*" />
+    
+    <!-- Progress bar to show OCR progress -->
+    <progress id="progressbar" value="0" max="1" style="visibility:hidden;"></progress>
+    
+    <!-- Div to display the extracted text -->
+    <h2>Extracted MRZ Text:</h2>
+    <pre id="result"></pre>
+    
+    <!-- Include Tesseract.js via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.0.0/dist/tesseract.min.js"></script>
+
+<script>
+function correctMRZ(text) {
+    // First replace common errors
+    text = text.replace(/8/g, 'B').replace(/0/g, 'O').replace(/1/g, 'I').replace(/5/g, 'S');
+
+    // Implement position-specific corrections based on MRZ format rules
+    // Passport number (positions 45-54)
+    text = text.substring(0, 44) +
+           text.substring(44, 54).replace(/O/g, '0').replace(/I/g, '1') +
+           text.substring(54);
+
+    // Date of birth (positions 58-63) and expiration date (positions 66-71)
+    text = text.substring(0, 57) +
+           text.substring(57, 63).replace(/O/g, '0').replace(/I/g, '1') +
+           text.substring(63, 71).replace(/O/g, '0').replace(/I/g, '1') +
+           text.substring(71);
+
+    return text;
+}
+
+document.getElementById('imageUpload').addEventListener('change', function(event) {
+    const file = event.target.files[0];
+    if (file) {
+        Tesseract.recognize(
+            file,
+            'eng',
+            {
+                logger: m => console.log(m),
+                tessedit_char_whitelist: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789<',
+                tessedit_pageseg_mode: 6
+            }
+        ).then(({ data: { text } }) => {
+            const correctedText = correctMRZ(text);
+            document.getElementById('result').textContent = correctedText;
+        }).catch(error => {
+            console.error('Error:', error);
+            document.getElementById('result').textContent = 'Error processing image';
+        });
+    }
+});
+</script>
+
+</body>
+</html>
